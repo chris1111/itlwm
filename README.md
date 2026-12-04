@@ -1,18 +1,6 @@
-## 该项目目的仅为为各路开发者提供macOS Sequoia和Tahoe的原生WCL接口，截至目前我的目的已达到，请用户转至此项目的下游项目，如ForbiddenItlwm以获得持续更新。
-
-## 高三生活忙碌，我将会把精力投入下一个项目的奠基和开创
-
-## 未来见
-
+[![Version](https://img.shields.io/github/v/tag/chris1111/itlwm?style=flat&label=Downloads)](https://github.com/chris1111/itlwm/releases)
 ## The purpose of this project is only to provide the native WCL interface of macOS Sequoia and Tahoe for developers. So far, my purpose has been achieved. Please transfer users to the downstream projects of this project, such as ForbiddenItlwm, to get continuous updates.
 
-## The senior year of high school is busy, and I will devote my energy to laying the foundation and creation of the next project.
-
-## See you in the future
-----
-
-
-[![Version](https://img.shields.io/github/v/tag/laobamac/itlwm?style=flat&label=Downloads)](https://github.com/laobamac/itlwm/releases)
 # itlwm
 
 **An Intel Wi-Fi Adapter Kernel Extension for macOS, based on the OpenBSD Project.**
@@ -57,16 +45,14 @@ including scanning, connecting, network switching, and private Wi-Fi addresses.
 - Device support follows the upstream hardware table; Tahoe compatibility still
   requires validation on each adapter.
 
-Download Sequoia or Tahoe **Release** and **Debug** builds from [this fork's Releases](https://github.com/laobamac/itlwm/releases).
+Download Sequoia or Tahoe **Release** and **Debug** builds from [my fork's Releases](https://github.com/chris1111/itlwm/releases).
 CI builds both systems and updates the alpha release after all builds pass on `main`.
 
-To build locally, install Xcode and Python 3, and check out MacKernelSDK commit
-`3f750085caa17ec3a7880f11c11bf4f48cd6a164` in `MacKernelSDK/`:
+### Building the Project:
 
-```sh
-xcodebuild -project itlwm.xcodeproj -scheme AirportItlwm-Tahoe \
-  -configuration Release ARCHS=x86_64 CODE_SIGNING_ALLOWED=NO build
-```
+- [x] `Clone and build Kext-Droplet-macOS:` Requirement Xcode 26
+```bash
+git clone https://github.com/chris1111/itlwm.git && cd $HOME/itlwm && ./Build_Kexts.tool airport
 
 ## Questions and Issues
 
