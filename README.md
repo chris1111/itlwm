@@ -50,7 +50,7 @@ CI builds both systems and updates the alpha release after all builds pass on `m
 
 ### Building the Project:
 
-- [x] `Clone and build Kext-Droplet-macOS:` Requirement Xcode 26
+- [x] `Clone and build itlwm:` Requirement Xcode 26
 ```bash
 git clone https://github.com/chris1111/itlwm.git && cd $HOME/itlwm && ./Build_Kexts.tool airport
 
